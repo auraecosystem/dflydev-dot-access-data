@@ -10,9 +10,9 @@ jobs:
         runs-on: ubuntu-latest
 
         steps:
-            - uses: actions/checkout@v2
+            - uses: actions/checkout@0717577d45739eb3c851188b29f50ed6c0b2194e # v2
 
-            - uses: shivammathur/setup-php@v2
+            - uses: shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962 # v2
               with:
                   php-version: 7.1
                   extensions: curl, mbstring
@@ -40,9 +40,9 @@ jobs:
                       composer-flags: '--ignore-platform-req=php'
 
         steps:
-            - uses: actions/checkout@v2
+            - uses: actions/checkout@0717577d45739eb3c851188b29f50ed6c0b2194e # v2
 
-            - uses: shivammathur/setup-php@v2
+            - uses: shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962 # v2
               with:
                   php-version: ${{ matrix.php }}
                   extensions: curl
@@ -71,9 +71,9 @@ jobs:
         runs-on: ubuntu-latest
 
         steps:
-            - uses: actions/checkout@v2
+            - uses: actions/checkout@0717577d45739eb3c851188b29f50ed6c0b2194e # v2
 
-            - uses: shivammathur/setup-php@v2
+            - uses: shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962 # v2
               with:
                   php-version: 7.1
                   extensions: curl
@@ -89,9 +89,9 @@ jobs:
         runs-on: ubuntu-latest
 
         steps:
-            - uses: actions/checkout@v2
+            - uses: actions/checkout@0717577d45739eb3c851188b29f50ed6c0b2194e # v2
 
-            - uses: shivammathur/setup-php@v2
+            - uses: shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962 # v2
               with:
                   php-version: 7.1
                   extensions: curl
